@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SecurePass ✨ - Aranara Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>SecurePass ✨</h1>
+        <div class="result-container">
+            <span id="result">P4ssw0rd!</span>
+            <button id="clipboard" title="Salin">📋</button>
+        </div>
+        <div class="settings">
+            <div class="setting">
+                <label>Panjang Karakter</label>
+                <input type="number" id="length" min="4" max="50" value="12">
+            </div>
+            <div class="setting">
+                <label>Sertakan Huruf Besar</label>
+                <input type="checkbox" id="uppercase" checked>
+            </div>
+            <div class="setting">
+                <label>Sertakan Huruf Kecil</label>
+                <input type="checkbox" id="lowercase" checked>
+            </div>
+            <div class="setting">
+                <label>Sertakan Angka</label>
+                <input type="checkbox" id="numbers" checked>
+            </div>
+            <div class="setting">
+                <label>Sertakan Simbol</label>
+                <input type="checkbox" id="symbols" checked>
+            </div>
+        </div>
+        <button id="generate" class="btn-large">Buat Password 🚀</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
